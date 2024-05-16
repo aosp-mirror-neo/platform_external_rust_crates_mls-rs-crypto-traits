@@ -33,10 +33,7 @@ rust_library {
         "default",
         "std",
     ],
-    cfgs: [
-        "mls_build_async",
-        "mls_build_async",
-    ],
+    cfgs: ["mls_build_async"],
     rustlibs: ["libmls_rs_core"],
     proc_macros: [
         "libasync_trait",
