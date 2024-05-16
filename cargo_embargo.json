@@ -1,3 +1,4 @@
 {
-    "extra_cfg": ["mls_build_async"]
+    "extra_cfg": ["mls_build_async"],
+    "run_cargo": false
 }
